@@ -57,6 +57,16 @@ install.bat --local C:\path\to\your\project\
 /pm:status-local        # Проверить статус
 ```
 
+#### Быстрый старт для багфиксов
+```bash
+# Быстрый способ - все в одной команде
+/pm:bugfix-start my-bug     # PRD + epic + анализ
+
+# Или поэтапно
+/pm:prd-bugfix my-bug       # Только PRD + epic
+/pm:next-task               # Начать анализ
+```
+
 ## 📋 Основные команды
 
 | Команда | Описание |
@@ -68,6 +78,13 @@ install.bat --local C:\path\to\your\project\
 | `/pm:task-start <id>` | Начать задачу |
 | `/pm:agents-status` | Статус агентов |
 | `/pm:backup-create` | Создать резервную копию |
+
+### 🐛 Команды для багфиксов
+
+| Команда | Описание |
+|---------|----------|
+| `/pm:prd-bugfix <имя>` | Создать PRD и epic для багфикса |
+| `/pm:bugfix-start <имя>` | Быстрый старт: PRD + epic + анализ |
 
 ## 🏗️ Что включено
 
@@ -108,6 +125,10 @@ install.bat --local C:\path\to\your\project\
 - **test-automator**: Автоматизация тестирования
 - **code-reviewer**: Анализ качества кода и безопасности
 - **spec-orchestrator**: Координация проектов и планирование
+
+### Работа с багами
+- **bug-analyzer**: Анализ и диагностика багов
+- **bug-fixer**: Быстрое исправление критических багов
 
 ## 📁 Структура файлов
 
